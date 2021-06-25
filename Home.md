@@ -1,4 +1,4 @@
 Welcome to the Synergy-Targon-ProjB wiki!
 
-Project Backlog:
-[Here](https://github.com/210614-JavaFS/Synergy-Targon-ProjB/wiki/ProjectB_backlog)
+Project Standups:
+[here](https://github.com/210614-JavaFS/Synergy-Targon-ProjB/wiki/Project-B-Standups)
